@@ -28,7 +28,7 @@ const PAYMENTS = {
     color: 0x5865F2,
     methods: [
       { id: 'julian_paypal',  emoji: '💳', label: 'PayPal (F&F ONLY)',  type: 'link', value: 'https://paypal.me/uldgoku' },
-      { id: 'julian_apple',   emoji: '🍎', label: 'Apple Pay',          type: 'info', value: '5513169500' },
+      { id: 'julian_apple',   emoji: '🍎', label: 'Apple Pay',          type: 'info', value: '+1 (551) 316-9500' },
       { id: 'julian_ltc',     emoji: '🪙', label: 'Litecoin (LTC)',     type: 'info', value: 'LciDjWUghbFEVvuJo25tcbR2Aj9iU89yvS' },
       { id: 'julian_ppgift',  emoji: '🎁', label: 'PayPal Gift Card',   type: 'link', value: 'https://www.g2a.com/search?query=paypal' },
       { id: 'julian_crypto',  emoji: '🎁', label: 'Crypto Gift Card',   type: 'link', value: 'https://www.g2a.com/gift-me-crypto-gift-card-ltc-50-usd-giftmecrypto-key-global-i10000511636031?suid=cb908f53-e328-4e04-b804-7ad1337034d5' },
